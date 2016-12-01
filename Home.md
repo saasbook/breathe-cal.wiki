@@ -1,6 +1,7 @@
 Because of some customizations that were made in the develpoment process, one first has to perform multiple steps in order to be able to run the included testing features
 
 Add the following gems:
+
     gem 'cucumber-rails', :require => false
     gem 'database_cleaner'
     gem 'rspec-rails'
@@ -8,7 +9,6 @@ Add the following gems:
     gem 'poltergeist'
     gem 'phantomjs', '1.9.8'
     gem 'selenium-webdriver'
-
     gem 'gmaps4rails'
     gem 'geocoder'
 
