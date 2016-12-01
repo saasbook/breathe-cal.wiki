@@ -23,13 +23,14 @@ In order to make Capybara use PhantomJS headless browser through the Poltergeist
 
     require 'capybara/poltergeist'
 
+Add the code below to the test setup file.
+
 
     Capybara.javascript_driver = :poltergeist
     Capybara.register_driver :poltergeist do |app|  
         Capybara::Poltergeist::Driver.new(app, js_error: false)
     end  
 
-Add the above to the test setup file.
 
 After that all that is left to do is run the migration file by typing in rake db:migrate in the terminal line
 
