@@ -15,9 +15,10 @@ Because of some customizations that were made in the develpoment process, one fi
     gem 'gmaps4rails'
     gem 'geocoder'
 
-And then run bundle install command in the terminal.
+And then run bundle install and bundle exec rails scommand in the terminal.
 
     bundle install
+    bundle exec rails s
 
 In order to make Capybara use PhantomJS headless browser through the Poltergeist driver there is one change that needs to be done:
 
