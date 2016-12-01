@@ -15,7 +15,7 @@ Make sure to also run the command
 
     bundle exec rails s
 
-In order to make Capybara use PhantomJS headless browser through the Poltergeist driver there is one change that needs to be done:
+In order to make Capybara use PhantomJS headless browser through the Poltergeist driver there is one change that needs to be done in env.rb:
 
     require 'capybara/poltergeist'
 
