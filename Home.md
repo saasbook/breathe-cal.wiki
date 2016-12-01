@@ -1,3 +1,6 @@
+
+# Set up Development
+
 Because of some customizations that were made in the develpoment process, one first has to perform multiple steps in order to be able to run the included testing features
 
 Add the following gems:
