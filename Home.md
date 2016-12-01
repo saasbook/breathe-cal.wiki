@@ -18,6 +18,13 @@ Because of some customizations that were made in the develpoment process, one fi
 And then run bundle install and bundle exec rails scommand in the terminal.
 
     bundle install
+
+As well, type npm install phantomjs to install phantomjs 
+
+    npm install phantomjs
+
+Make sure to also run the command 
+
     bundle exec rails s
 
 In order to make Capybara use PhantomJS headless browser through the Poltergeist driver there is one change that needs to be done:
