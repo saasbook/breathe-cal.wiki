@@ -41,6 +41,7 @@ Add the code below to the test setup file.
 
 
 After that all that is left to do is run the migration file by typing in rake db:migrate in the terminal line
+
     rake db:migrate
 
 
