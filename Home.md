@@ -19,9 +19,10 @@ And then run bundle install command in the terminal.
 
     bundle install
 
-### In order to make Capybara use PhantomJS headless browser through the Poltergeist driver there is one change that needs to be done:
+In order to make Capybara use PhantomJS headless browser through the Poltergeist driver there is one change that needs to be done:
 
     require 'capybara/poltergeist'
+
 
     Capybara.javascript_driver = :poltergeist
     Capybara.register_driver :poltergeist do |app|  
