@@ -33,5 +33,26 @@ Add the code below to the test setup file.
 
 
 After that all that is left to do is run the migration file by typing in rake db:migrate in the terminal line
+    rake db:migrate
 
-Now, in order to run any of the cucumber features we type cucumber features/*
+
+
+# Running Tests
+
+Best practice to use bundle exec before all the following commands
+
+## All tests
+
+    run rake
+
+## Cucumber tests
+
+    bundle exec cucumber
+    bundle exec cucumber path/to/file.feature    # for specific feature files
+    bundle exec cucumber --tags @tagname         # for specific tags
+
+## Rspec tests
+
+    bundle exec rspec --color
+    bundle exec rspec path/to/file.rb for        # for specific rspec files
+    bundle exec rspec path/to/file.rb:15         # for specific lines
